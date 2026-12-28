@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "oncocite": {
+      "command": "oncocite-mcp",
+      "args": ["mcp-stdio"]
+    },
+    "oncocite-remote": {
+      "url": "https://oncocite.com/.well-known/mcp.json"
+    }
+  }
+}

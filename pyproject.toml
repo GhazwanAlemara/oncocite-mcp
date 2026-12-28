@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oncocite-mcp"
+version = "1.0.0"
+description = "Open-source zero-dependency CLI and MCP stdio server for cited oncology clinical trial benchmarks (oncocite.com)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+authors = [{ name = "Data Genius LLC", email = "ghazwan@datagenius.io" }]
+keywords = ["oncology", "clinical-trials", "mcp", "claude", "cursor", "biotech", "evidence"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Healthcare Industry",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+dependencies = []
+
+[project.scripts]
+oncocite-mcp = "oncocite_mcp.cli:main"
+
+[project.urls]
+Homepage = "https://oncocite.com"
+Repository = "https://github.com/GhazwanAlemara/oncocite-mcp"
+Issues = "https://github.com/GhazwanAlemara/oncocite-mcp/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
