@@ -9,7 +9,7 @@ Open-source, zero-dependency Python CLI and stdio Model Context Protocol (MCP) s
 ## Quick Start
 
 ```bash
-pip install oncocite-mcp
+pip install https://github.com/GhazwanAlemara/oncocite-mcp/releases/download/v1.0.0/oncocite_mcp-1.0.0-py3-none-any.whl
 
 # Offline schema demo (zero network calls)
 oncocite-mcp demo
